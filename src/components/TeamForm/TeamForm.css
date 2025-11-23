@@ -1,0 +1,4 @@
+/* reuse modal styles */
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;z-index:80}
+.modal{width:560px;max-width:100%;}
+@media (max-width:600px){.modal{width:100%}}
